@@ -8,6 +8,18 @@ description: Generate images (illustrations, mockups, marketing visuals, cat pic
 The local **codex CLI** (logged into GPT-5.5) has a built-in image-generation tool.
 Drive it non-interactively with `codex exec`.
 
+## Prerequisites — auto-install
+
+Before first use, ensure `codex` is installed. Run this check (it self-installs if missing):
+
+```bash
+command -v codex >/dev/null 2>&1 || brew install codex
+```
+
+- On macOS without Homebrew: install Homebrew first (`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`), then `brew install codex`.
+- On npm-capable machines: `npm i -g @openai/codex` as a fallback.
+- After install, the user must run `codex` once to log in (interactive) — the skill cannot complete login for them. If `codex exec` fails with an auth error, STOP and tell the user to run `codex` and sign in.
+
 ## Command
 
 ```bash

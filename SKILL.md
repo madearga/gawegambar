@@ -1,5 +1,5 @@
 ---
-name: image-gen
+name: gawegambar
 description: Generate images (illustrations, mockups, marketing visuals, cat pics) via the codex CLI using GPT-5.5's built-in image-generation tool. Use whenever the user asks to generate, create, draw, or render an image.
 ---
 
